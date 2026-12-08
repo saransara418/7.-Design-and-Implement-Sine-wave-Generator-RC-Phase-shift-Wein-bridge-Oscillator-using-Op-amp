@@ -63,13 +63,19 @@ Rf = 15K *2=30KΩ
 
 
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-08 at 5 03 53 PM" src="https://github.com/user-attachments/assets/f9f21a44-da8b-4fd3-9774-a8dcda483540" />
 
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-08 at 5 04 09 PM" src="https://github.com/user-attachments/assets/6e518b5e-08d1-48f3-a475-06ecab652c4c" />
 
   **MODEL GRAPH:**
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-08 at 5 04 51 PM" src="https://github.com/user-attachments/assets/4f97b41d-43ff-4467-9e8b-e1e924e807af" />
+<img width="1329" height="1600" alt="WhatsApp Image 2026-12-08 at 5 05 37 PM" src="https://github.com/user-attachments/assets/ca5cd2bd-6762-45b4-a6be-e0cde189f1c2" />
 
 
   **TABULATION:**
- 
+ <img width="1600" height="881" alt="WhatsApp Image 2026-12-08 at 5 06 35 PM" src="https://github.com/user-attachments/assets/156925f8-a765-42a1-b1ca-5c00062b44d9" />
+<img width="1600" height="1008" alt="WhatsApp Image 2026-12-08 at 5 07 13 PM" src="https://github.com/user-attachments/assets/fcf1801e-3fd3-43b9-a23a-d0a4004b4328" />
+
 
 
 
